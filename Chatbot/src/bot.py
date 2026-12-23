@@ -62,7 +62,7 @@ async def heh(ctx, count_heh=10000):
 @bot.command()
 async def help(ctx):
     # Kullanılabilir komutları metin olarak listeler
-    await ctx.send("Ben bir chat botum. $merhaba, $bye, $nasılsın, $yardım ve $tahminoyunu komutlarını kullanabilirsiniz.")
+    await ctx.send("Ben bir discord chat botuyum. $merhaba, $bye, $nasılsın, $yardım ve $tahminoyunu gibi komutlarimi kullanabilirsiniz.")
 
 
 @bot.command()
