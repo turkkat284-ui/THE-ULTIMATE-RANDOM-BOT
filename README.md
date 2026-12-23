@@ -9,8 +9,6 @@
 ![Requests](https://img.shields.io/badge/K%C3%BCt%C3%BCphane-requests-2CA5E0?style=for-the-badge)
 ![Önek](https://img.shields.io/badge/%C3%96nek-%24-success?style=for-the-badge)
 
-[**English**](README.md) • [**Türkçe**](README_tr.md)
-
 </div>
 
 ---
@@ -50,14 +48,8 @@
    python bot.py
    ```
 
----
-
-## 📝 Notlar
-- Özel `@bot.command() async def help(ctx):` tanımı, `discord.py`'nin yerleşik yardım komutunu ezer.
-- `$tahminoyunu` ve `$mem` komutlarında henüz `TimeoutError`, `ValueError` veya eksik dosya hataları için `try/except` koruması yok.
-
 <div align="center">
 
-*`discord.py` ile geliştirildi • [Switch to English README](README.md)*
+*`discord.py` ile geliştirildi*
 
 </div>
