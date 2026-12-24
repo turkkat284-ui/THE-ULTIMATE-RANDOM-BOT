@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Discord Bot (`$`)
+# 🤖 THE ULTIMATE RANDOM BOT (`$`)
 
 **Mini oyunlar, yardımcı araçlar, yerel meme gönderimi, rastgele hayvan API'leri ve anlık gecikme sorgusu sunan hafif bir `discord.py` botu.**
 
